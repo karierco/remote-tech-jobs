@@ -173,7 +173,7 @@ def build_readme(jobs: list[dict[str, Any]]) -> str:
         rows.append(
             "    <tr>\n"
             f"      <td><strong>{company}</strong></td>\n"
-            f"      <td>{title}</td>\n"
+            f"      <td><a href=\"{url}\">{title}</a></td>\n"
             f"      <td align=\"center\">{loc}</td>\n"
             f"      <td align=\"right\"><code>{salary}</code></td>\n"
             f"      <td align=\"center\">{age}</td>\n"
