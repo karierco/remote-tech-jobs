@@ -1,124 +1,856 @@
-# 🌍 Remote Tech Jobs (Daily Auto-Updated)
+<div align="center">
 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--11%2006%3A38%20UTC-blue) ![Active Jobs](https://img.shields.io/badge/Remote%20Tech%20Jobs-100-brightgreen) [![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-0066ff)](https://karier.co)
+<a href="https://karier.co">
+  <img src="https://karier.co/karier-logo.png" alt="Karier.co" height="44" />
+</a>
 
-A daily auto-updated list of verified **remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT** jobs worldwide — aggregated by **[Karier.co](https://karier.co)**.
+# 🌍 Remote Tech Jobs
 
-> ⭐ **Star or Watch** this repo to get fresh remote tech roles every day.
+**Daily auto-updated list of verified remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT roles worldwide.**
 
-### Browse More Jobs by Country
-🇺🇸 [United States](https://karier.co/us/jobs) · 🇬🇧 [United Kingdom](https://karier.co/gb/jobs) · 🇩🇪 [Germany](https://karier.co/de/jobs) · 🇸🇬 [Singapore](https://karier.co/sg/jobs) · 🇨🇦 [Canada](https://karier.co/ca/jobs) · 🇦🇺 [Australia](https://karier.co/au/jobs) · 🇮🇳 [India](https://karier.co/in/jobs) · 🇸🇦 [Saudi Arabia](https://karier.co/sa/jobs)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--11%2006%3A46%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
+[![Active Roles](https://img.shields.io/badge/Active%20Roles-100-10B981?style=flat-square)](https://karier.co/jobs)
+[![Countries](https://img.shields.io/badge/Countries-21%2B-6366F1?style=flat-square)](https://karier.co/jobs)
+[![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-111827?style=flat-square)](https://karier.co)
 
----
+<p>
+  <a href="https://karier.co/jobs"><strong>Browse All Global Jobs →</strong></a>
+</p>
 
-## Latest Remote Tech Roles (100)
-
-| Role | Company | Location | Salary | Posted | Apply |
-| :--- | :--- | :--- | :--- | :---: | :---: |
-| **Help Desk Analyst** | Exo Group, LLC | Remote (🇺🇸 US) | — | Dec 10 | [Apply →](https://karier.co/us/job/help-desk-analyst-exo-group-91825) |
-| **Full Stack Product Engineer** | Jobgether | Remote (🇺🇸 US) | USD 180k–320k/yr | Dec 10 | [Apply →](https://karier.co/us/job/full-stack-product-engineer-jobgether-81270) |
-| **Data Integration Technologist** | Jobgether | Remote (🇺🇸 US) | USD 129k–177k/yr | Dec 10 | [Apply →](https://karier.co/us/job/data-integration-technologist-jobgether-18293) |
-| **Cybersecurity Engineer (Technology Risk Portfolio Analyst)** | Jobgether | Remote (🇺🇸 US) | USD 123.8k–300k/yr | Dec 10 | [Apply →](https://karier.co/us/job/cybersecurity-engineer-technology-risk-portfolio-analyst-jobgether-69317) |
-| **PLM Berater / Solution Engineer (m/w/d/kA) - CIM Database** | kostalgroup | Remote (🇩🇪 DE) | — | Dec 10 | [Apply →](https://karier.co/de/job/plm-berater-solution-engineer-m-w-d-ka-cim-database-kostal-group-19145) |
-| **Projektleiter (m/w/d) Immobilienwirtschaft - Großraum Düsseldorf** | Allianz | Remote (🇩🇪 DE) | — | Dec 10 | [Apply →](https://karier.co/de/job/projektleiter-m-w-d-immobilienwirtschaft-grossraum-allianz-63696) |
-| **Senior Systems Engineer** | Leidos | Remote (🇺🇸 US) | USD 135.2k–244.4k/yr | Dec 10 | [Apply →](https://karier.co/us/job/senior-systems-engineer-leidos-21699) |
-| **Information Technology/Assurance (IT/IA) Specialist I** | General Dynamics | Remote (🇺🇸 US) | USD 82.2k–111.2k/yr | Dec 10 | [Apply →](https://karier.co/us/job/information-technology-assurance-it-ia-specialist-i-general-dynamics-42555) |
-| **Systems Analyst VI** | Texas Health and Human Services Commission | Remote (🇺🇸 US) | USD 7.0k–11.9k/mo | Dec 10 | [Apply →](https://karier.co/us/job/systems-analyst-vi-texas-health-and-human-services-70051) |
-| **Senior Software Engineer (Platform Engineering)-Remote, USA** | Tempus | Remote (🇺🇸 US) | USD 130k–150k/yr | Dec 10 | [Apply →](https://karier.co/us/job/senior-software-engineer-platform-engineering-remote-usa-tempus-81285) |
-| **DevSecOps Engineer** | Leidos | Remote (🇺🇸 US) | USD 89.7k–162.2k/yr | Dec 10 | [Apply →](https://karier.co/us/job/devsecops-engineer-leidos-58914) |
-| **Data Engineer** | Leidos | Remote (🇺🇸 US) | USD 75.7k–136.3k/yr | Dec 10 | [Apply →](https://karier.co/us/job/data-engineer-leidos-44521) |
-| **Senior Software Developer** | Hexagon AB | Remote (🇺🇸 US) | — | Dec 10 | [Apply →](https://karier.co/us/job/senior-software-developer-hexagon-51108) |
-| **IT-Support Mitarbeiter (1st- & 2nd-Level) (m/w/d) für mailbox** | Heinlein Group | Remote (🇩🇪 DE) | — | Dec 10 | [Apply →](https://karier.co/de/job/it-support-mitarbeiter-1st-2nd-level-m-w-d-fur-mailbox-heinlein-group-65166) |
-| **Mid-Level Software Engineer** | Clera | Remote (🇺🇸 US) | USD 140k–160k/yr | Dec 10 | [Apply →](https://karier.co/us/job/mid-level-software-engineer-clera-74872) |
-| **Associate Director, Product Management** | Humana | Remote (🇺🇸 US) | USD 138.9k–191k/yr | Dec 10 | [Apply →](https://karier.co/us/job/associate-director-product-management-humana-13037) |
-| **Director - Journey Transformation and Service Design** | Humana | Remote (🇺🇸 US) | USD 150k–206.3k/yr | Dec 10 | [Apply →](https://karier.co/us/job/director-journey-transformation-and-service-design-humana-86059) |
-| **Looking for Sr. Python Engineer Remote Job** | KPG99 INC | Remote (🇺🇸 US) | — | Dec 09 | [Apply →](https://karier.co/us/job/looking-for-sr-python-engineer-remote-job-kpg-99-12989) |
-| **Software Engineer (Python & Shell Scripting)** | Genpact | Remote (🇺🇸 US) | USD 60k–75k/yr | Dec 09 | [Apply →](https://karier.co/us/job/software-engineer-python-shell-scripting-genpact-18563) |
-| **Sr Developer – Python, Data Engineering & AI** | Blackstraw | Remote (🇺🇸 US) | — | Dec 09 | [Apply →](https://karier.co/us/job/sr-developer-python-data-engineering-ai-blackstraw-46224) |
-| **Backend Engineer** | Avanciers Inc. | Remote (🇺🇸 US) | — | Dec 09 | [Apply →](https://karier.co/us/job/backend-engineer-avanciers-40101) |
-| **Software Engineer** | The Amatriot Group | Remote (🇺🇸 US) | USD 80k–105k/yr | Dec 09 | [Apply →](https://karier.co/us/job/software-engineer-the-amatriot-group-11539) |
-| **Enterprise Sales Engineer** | Rubrik | Remote (🇬🇧 UK) | — | Dec 09 | [Apply →](https://karier.co/gb/job/enterprise-sales-engineer-rubrik-23428) |
-| **Trainee AI Transformation - Financial Services (w/m/d)** | jobs.pwc.de | Remote (🇩🇪 DE) | — | Dec 09 | [Apply →](https://karier.co/de/job/trainee-ai-transformation-financial-services-w-m-d-jobs-pwc-de-11945) |
-| **Solution Consultant (Supply Chain - Agentic Business Processes)** | TraceLink, Inc | Remote (🇺🇸 US) | USD 121.2k–153.0k/yr | Dec 08 | [Apply →](https://karier.co/us/job/solution-consultant-supply-chain-agentic-business-processes-tracelink-19909) |
-| **Senior Recruiter, Hardware** | Tenstorrent | Remote (🇺🇸 US) | USD 100k–177k/yr | Dec 08 | [Apply →](https://karier.co/us/job/senior-recruiter-hardware-tenstorrent-69396) |
-| **Design Lead** | N4 Studio | Remote (🇨🇦 CA) | — | Dec 08 | [Apply →](https://karier.co/ca/job/design-lead-n4-studio-45241) |
-| **Meteorology Software Developer** | Pitch Aeronautics | Remote (🇺🇸 US) | — | Dec 08 | [Apply →](https://karier.co/us/job/meteorology-software-developer-pitch-aeronautics-36202) |
-| **Project Manager - Microelectronics** | Veolia | Remote (🇺🇸 US) | — | Dec 08 | [Apply →](https://karier.co/us/job/project-manager-microelectronics-veolia-servicios-peru-s-a-c-46477) |
-| **Softwareentwickler (m/w/i) Automatisierungstechnik** | IMS Group | Remote (🇩🇪 DE) | EUR 55k–60k/yr | Dec 08 | [Apply →](https://karier.co/de/job/softwareentwickler-m-w-i-automatisierungstechnik-ims-group-88253) |
-| **Graphic Design Intern** | Capra Asia | Remote (🇮🇳 IN) | — | Dec 07 | [Apply →](https://karier.co/in/job/graphic-design-intern-capra-asia-86840) |
-| **IT Administrator** | Index | Remote (🇮🇳 IN) | — | Dec 07 | [Apply →](https://karier.co/in/job/it-administrator-index-64257) |
-| **Product Owner** | ROI | Remote (🇬🇧 UK) | — | Dec 07 | [Apply →](https://karier.co/gb/job/product-owner-roi-32413) |
-| **Salesforce Security & Data Governance Architect** | Astek | Remote (🇨🇦 CA) | — | Dec 07 | [Apply →](https://karier.co/ca/job/salesforce-security-data-governance-architect-astek-94119) |
-| **Python Engineer \| $150/hr Remote** | Crossing Hurdles | Remote (🇨🇦 CA) | CAD 150/hr | Dec 07 | [Apply →](https://karier.co/ca/job/python-engineer-150-hr-remote-crossing-hurdles-63143) |
-| **Sales Engineer DACH region** | QIZ Security | Remote (🇩🇪 DE) | — | Dec 07 | [Apply →](https://karier.co/de/job/sales-engineer-dach-region-qiz-security-74323) |
-| **Senior Product Manager, Core Platform** | Vegatech | Remote (🇺🇸 US) | — | Dec 07 | [Apply →](https://karier.co/us/job/senior-product-manager-core-platform-vegatech-79490) |
-| **Senior Desktop Support Engineer- Greater Tampa** | MaxHealth | Remote (🇺🇸 US) | — | Dec 07 | [Apply →](https://karier.co/us/job/senior-desktop-support-engineer-greater-tampa-max-health-78175) |
-| **Technical Service Engineer** | Amrize | Remote (🇺🇸 US) | USD 104.2k/yr | Dec 06 | [Apply →](https://karier.co/us/job/technical-service-engineer-amrize-36348) |
-| **Chief Information Security Officer, Ref. #26-16** | StateJobsNY | Remote (🇺🇸 US) | — | Dec 06 | [Apply →](https://karier.co/us/job/chief-information-security-officer-ref-26-16-statejobsny-36666) |
-| **Software Engineer II** | Computer Task Group, Inc | Remote (🇺🇸 US) | USD 47–78/hr | Dec 06 | [Apply →](https://karier.co/us/job/software-engineer-ii-computer-task-group-54090) |
-| **Desktop Support L1** | Service Global, Inc | Remote (🇺🇸 US) | — | Dec 06 | [Apply →](https://karier.co/us/job/desktop-support-l1-service-global-80008) |
-| **Desktop Engineer L1** | Service Global, Inc | Remote (🇺🇸 US) | — | Dec 06 | [Apply →](https://karier.co/us/job/desktop-engineer-l1-service-global-65536) |
-| **Security Analyst** | Samaritan Ministries | Remote (🇺🇸 US) | USD 69.3k–104k/yr | Dec 06 | [Apply →](https://karier.co/us/job/security-analyst-samaritan-ministries-10433) |
-| **Identity & Access Management Analyst** | Samaritan Ministries | Remote (🇺🇸 US) | USD 69.3k–104k/yr | Dec 06 | [Apply →](https://karier.co/us/job/identity-access-management-analyst-samaritan-ministries-20174) |
-| **AI Engineer** | ZAO Begun | Remote (🇮🇳 IN) | USD 200/hr | Dec 06 | [Apply →](https://karier.co/in/job/ai-engineer-zao-begun-56284) |
-| **Developer Advocate** | ZAO Begun | Remote (🇮🇳 IN) | USD 200/hr | Dec 06 | [Apply →](https://karier.co/in/job/developer-advocate-zao-begun-77946) |
-| **AI-Native Software Engineer, Paid Expert Panel** | ZAO Begun | Remote (🇮🇳 IN) | USD 200/hr | Dec 06 | [Apply →](https://karier.co/in/job/ai-native-software-engineer-paid-expert-panel-zao-begun-44420) |
-| **Full Stack Engineer** | ZAO Begun | Remote (🇮🇳 IN) | USD 200/hr | Dec 06 | [Apply →](https://karier.co/in/job/full-stack-engineer-zao-begun-63728) |
-| **Graphic Designer** | Kiddie Academy | Remote (🇺🇸 US) | USD 65k–75k/yr | Dec 05 | [Apply →](https://karier.co/us/job/graphic-designer-kiddie-academy-85088) |
-| **Software Engineer (AI / Automation)** | DocsDocs Technologies | Remote (🇮🇳 IN) | USD 20/hr | Dec 05 | [Apply →](https://karier.co/in/job/software-engineer-ai-automation-docsdocs-technologies-58545) |
-| **Experiential Designer** | Robert Half | Remote (🇺🇸 US) | USD 30–38/hr | Dec 05 | [Apply →](https://karier.co/us/job/experiential-designer-robert-half-59299) |
-| **IT/OT Network Administrator** | Robert Half | Remote (🇺🇸 US) | USD 75k–120k/yr | Dec 05 | [Apply →](https://karier.co/us/job/it-ot-network-administrator-robert-half-54858) |
-| **Help Desk/Desktop Support Field Technician** | Robert Half | Remote (🇺🇸 US) | USD 30–35/hr | Dec 05 | [Apply →](https://karier.co/us/job/help-desk-desktop-support-field-technician-robert-half-81334) |
-| **Senior Software Engineer - Confluent** | IBM | Remote (🇮🇳 IN) | — | Dec 05 | [Apply →](https://karier.co/in/job/senior-software-engineer-confluent-ibm-43785) |
-| **Associate Product Manager** | muellerwaterproducts | Remote (🇺🇸 US) | — | Dec 05 | [Apply →](https://karier.co/us/job/associate-product-manager-mueller-water-products-86045) |
-| **FSO - Tech Consulting - TSD - Life Insurance Technology SPM Technical Architect - Manager** | EY | Remote (🇺🇸 US) | USD 154k–256.7k/yr | Dec 05 | [Apply →](https://karier.co/us/job/fso-tech-consulting-tsd-life-insurance-technology-spm-ey-68951) |
-| **Azure DevOps Engineer** | Apex Systems | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/azure-devops-engineer-apex-systems-14979) |
-| **MSP & Cybersecurity Sales Executive (Remote)** | TRAC Recruiting | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/msp-cybersecurity-sales-executive-remote-trac-recruiting-30559) |
-| **Architectural Design Professional** | Davis Partnership Architects | Remote (🇺🇸 US) | USD 57k–62k/yr | Dec 04 | [Apply →](https://karier.co/us/job/architectural-design-professional-davis-partnership-architects-58757) |
-| **AI / ML Manager – Computer Vision** | X4 Engineering | Remote (🇺🇸 US) | USD 180k–200k/yr | Dec 04 | [Apply →](https://karier.co/us/job/ai-ml-manager-computer-vision-x4-engineering-75129) |
-| **Traveling Mechanical Project Manager** | CyberCoders | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/traveling-mechanical-project-manager-cybercoders-92247) |
-| **Elektronikentwickler Embedded Systems (m/w/d)** | HEADFOUND | Remote (🇩🇪 DE) | EUR 70k–85k/yr | Dec 04 | [Apply →](https://karier.co/de/job/elektronikentwickler-embedded-systems-m-w-d-headfound-16381) |
-| **Linux DevOps Engineer mit Ansible und Docker Kenntnissen (m/w/d)** | auteega Gmbh | Remote (🇩🇪 DE) | — | Dec 04 | [Apply →](https://karier.co/de/job/linux-devops-engineer-mit-ansible-und-docker-kenntnissen-m-auteega-62192) |
-| **DevOps Engineer** | James Adams | Remote (🇬🇧 UK) | GBP 60k/yr | Dec 04 | [Apply →](https://karier.co/gb/job/devops-engineer-james-adams-22645) |
-| **Senior Android Developer** | Arkhya Tech Inc. | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/senior-android-developer-arkhya-tech-40148) |
-| **REMOTE - Lead DevOps Engineer** | Orbis Group | Remote (🇬🇧 UK) | — | Dec 04 | [Apply →](https://karier.co/gb/job/remote-lead-devops-engineer-orbis-group-86350) |
-| **Frontend App Engineer** | Brooksource | Remote (🇺🇸 US) | USD 55–65/hr | Dec 04 | [Apply →](https://karier.co/us/job/frontend-app-engineer-brooksource-18929) |
-| **Senior TypeScript Architect** | MapLarge | Remote (🇺🇸 US) | USD 175k–215k/yr | Dec 04 | [Apply →](https://karier.co/us/job/senior-typescript-architect-maplarge-74484) |
-| **Senior Frontend Engineer** | Brooksource | Remote (🇺🇸 US) | USD 55–65/hr | Dec 04 | [Apply →](https://karier.co/us/job/senior-frontend-engineer-brooksource-30355) |
-| **Senior DevOps Engineer** | Digital Gurus | Remote (🇬🇧 UK) | GBP 75k–85k/yr | Dec 04 | [Apply →](https://karier.co/gb/job/senior-devops-engineer-digital-gurus-51146) |
-| **Frontend UI Developer** | The Methodical Group | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/frontend-ui-developer-the-methodical-group-81691) |
-| **Lead AEM Front-End Developer** | TalentFish | Remote (🇺🇸 US) | USD 90k–120k/yr | Dec 04 | [Apply →](https://karier.co/us/job/lead-aem-front-end-developer-talentfish-33161) |
-| **Senior Front End Software Engineer (React / TypeScript, Node.js) - 100% Remote** | Optomi | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/senior-front-end-software-engineer-react-typescript-node-js-optomi-59603) |
-| **Frontend Developer** | SoTalent | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/frontend-developer-sotalent-10849) |
-| **Security Posture Mgr. II** | Aflac | Remote (🇺🇸 US) | USD 90k–125k/yr | Dec 04 | [Apply →](https://karier.co/us/job/security-posture-mgr-ii-aflac-81793) |
-| **Web Frontend Developer – AI-Native Care Experience Platform (React)** | Azodha | Remote (🇮🇳 IN) | — | Dec 04 | [Apply →](https://karier.co/in/job/web-frontend-developer-ai-native-care-experience-platform-azodha-90695) |
-| **Staff Product Designer, Equities & Options** | Coinbase | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/staff-product-designer-equities-options-coinbase-10078) |
-| **IT Support Technician** | Allied Steel Buildings | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/it-support-technician-allied-steel-buildings-82184) |
-| **SAP S/4 HANA Security BASIS Consultant - Remote** | Simple Solutions | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/sap-s-4-hana-security-basis-consultant-remote-simple-solutions-39474) |
-| **Data Scientist, Databricks and Mosaic AI** | OpenDataJobs | Remote (🇺🇸 US) | USD 110k–140k/yr | Dec 04 | [Apply →](https://karier.co/us/job/data-scientist-databricks-and-mosaic-ai-opendata-jobs-33749) |
-| **Associate Vice President, Cyber Security (Remote)** | Hyatt Corporation | Remote (🇺🇸 US) | — | Dec 04 | [Apply →](https://karier.co/us/job/associate-vice-president-cyber-security-remote-hyatt-36090) |
-| **Quality Assurance Specialist** | Prescott's, Inc | Remote (🇺🇸 US) | USD 65k–70k/yr | Dec 04 | [Apply →](https://karier.co/us/job/quality-assurance-specialist-prescotts-16828) |
-| **Project Manager, Enterprise AI Portfolio & Governance** | AMN Healthcare | Remote (🇺🇸 US) | USD 82k–97.5k/yr | Dec 04 | [Apply →](https://karier.co/us/job/project-manager-enterprise-ai-portfolio-governance-amn-healthcare-77302) |
-| **Project Manager** | Planet DDS | Remote (🇺🇸 US) | USD 101k–126k/yr | Dec 03 | [Apply →](https://karier.co/us/job/project-manager-planet-dds-62438) |
-| **Astronomer & Space Scientist** | SME Careers by SuperAnnotate | Remote (BD) | USD 100/hr | Dec 03 | [Apply →](https://karier.co/bd/job/astronomer-space-scientist-sme-careers-by-superannotate-73555) |
-| **Data Scientist** | SME Careers by SuperAnnotate | Remote (🇩🇪 DE) | USD 100/hr | Dec 03 | [Apply →](https://karier.co/de/job/data-scientist-sme-careers-by-superannotate-36074) |
-| **Full Stack Engineer (Node.js and React)** | SME Careers by SuperAnnotate | Remote (🇩🇪 DE) | USD 100/hr | Dec 03 | [Apply →](https://karier.co/de/job/full-stack-engineer-node-js-and-react-sme-careers-by-superannotate-98819) |
-| **React Native Engineer** | SME Careers by SuperAnnotate | Remote (🇩🇪 DE) | USD 100/hr | Dec 03 | [Apply →](https://karier.co/de/job/react-native-engineer-sme-careers-by-superannotate-65593) |
-| **Android Engineer (Kotlin and Java)** | SME Careers by SuperAnnotate | Remote (BD) | USD 110/hr | Dec 03 | [Apply →](https://karier.co/bd/job/android-engineer-kotlin-and-java-sme-careers-by-superannotate-40635) |
-| **C# Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 65/hr | Dec 03 | [Apply →](https://karier.co/bd/job/c-engineer-sme-careers-by-superannotate-74788) |
-| **SQL Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 50/hr | Dec 03 | [Apply →](https://karier.co/bd/job/sql-engineer-sme-careers-by-superannotate-65972) |
-| **iOS Engineer (Swift and Objective-C)** | SME Careers by SuperAnnotate | Remote (🇩🇪 DE) | USD 110/hr | Dec 03 | [Apply →](https://karier.co/de/job/ios-engineer-swift-and-objective-c-sme-careers-by-superannotate-76348) |
-| **Java Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 55/hr | Dec 03 | [Apply →](https://karier.co/bd/job/java-engineer-sme-careers-by-superannotate-77686) |
-| **JavaScript Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 60/hr | Dec 03 | [Apply →](https://karier.co/bd/job/javascript-engineer-sme-careers-by-superannotate-28911) |
-| **PHP Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 60/hr | Dec 03 | [Apply →](https://karier.co/bd/job/php-engineer-sme-careers-by-superannotate-12331) |
-| **Ruby Engineer** | SME Careers by SuperAnnotate | Remote (BD) | USD 55/hr | Dec 03 | [Apply →](https://karier.co/bd/job/ruby-engineer-sme-careers-by-superannotate-51151) |
-| **English Quality Assurance Lead (QAL)** | SME Careers by SuperAnnotate | Remote (🇺🇸 US) | USD 35/hr | Dec 03 | [Apply →](https://karier.co/us/job/english-quality-assurance-lead-qal-sme-careers-by-superannotate-41252) |
-| **Biology Quality Assurance Lead (QAL)** | SME Careers by SuperAnnotate | Remote (🇺🇸 US) | USD 75/hr | Dec 03 | [Apply →](https://karier.co/us/job/biology-quality-assurance-lead-qal-sme-careers-by-superannotate-69566) |
-| **Legal Quality Assurance Lead (QAL)** | SME Careers by SuperAnnotate | Remote (🇺🇸 US) | USD 120/hr | Dec 03 | [Apply →](https://karier.co/us/job/legal-quality-assurance-lead-qal-sme-careers-by-superannotate-10412) |
+</div>
 
 ---
 
-## How It Works
-- Updated automatically every day at **06:00 UTC** via GitHub Actions.
-- Sources verified, active remote tech roles from **[Karier.co](https://karier.co)**.
-- Looking for non-remote or more specialized roles? Search thousands of active listings at **[karier.co/jobs](https://karier.co/jobs)**.
+> ⭐ **Star** or **Watch** this repository to stay updated with fresh remote tech roles every day at **06:00 UTC**.
+
+### 🔎 Explore by Major Market
+🇺🇸 [United States](https://karier.co/us/jobs) · 🇬🇧 [United Kingdom](https://karier.co/gb/jobs) · 🇩🇪 [Germany](https://karier.co/de/jobs) · 🇸🇬 [Singapore](https://karier.co/sg/jobs) · 🇨🇦 [Canada](https://karier.co/ca/jobs) · 🇦🇺 [Australia](https://karier.co/au/jobs) · 🇮🇳 [India](https://karier.co/in/jobs) · 🇸🇦 [Saudi Arabia](https://karier.co/sa/jobs) · 🌍 [All Countries](https://karier.co/jobs)
+
+---
+
+## 📋 Latest Remote Tech Roles (100)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Company</th>
+      <th align="left">Role</th>
+      <th align="center">Country</th>
+      <th align="right">Salary</th>
+      <th align="center">Age</th>
+      <th align="center">Apply</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Exo Group, LLC</strong></td>
+      <td>Help Desk Analyst</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/help-desk-analyst-exo-group-91825"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>inetum2</strong></td>
+      <td>Consultor(a) de Segurança da Informação Pleno</td>
+      <td align="center">🇧🇷&nbsp;BR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/br/job/consultor-a-de-seguranca-da-informacao-pleno-inetum-35793"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>inetum2</strong></td>
+      <td>Consultor SAP CAR</td>
+      <td align="center">🇨🇴&nbsp;CO</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/co/job/consultor-sap-car-inetum-84264"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>DELTABLOC International GmbH</strong></td>
+      <td>Projektleitung Produktmanagement</td>
+      <td align="center">🇦🇹&nbsp;AT</td>
+      <td align="right"><code>€4.1k/mo</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/at/job/projektleitung-produktmanagement-deltabloc-international-19598"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>BearingPoint GmbH</strong></td>
+      <td>Berufspraktikum Software Engineering (m/w/x)</td>
+      <td align="center">🇦🇹&nbsp;AT</td>
+      <td align="right"><code>€1.7k/mo</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/at/job/berufspraktikum-software-engineering-m-w-x-bearingpoint-78357"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>BearingPoint GmbH</strong></td>
+      <td>Ferialpraktikum Software Engineering (m/w/x)</td>
+      <td align="center">🇦🇹&nbsp;AT</td>
+      <td align="right"><code>€1.5k/mo</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/at/job/ferialpraktikum-software-engineering-m-w-x-bearingpoint-24593"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Jobgether</strong></td>
+      <td>Full Stack Product Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$180k–320k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/full-stack-product-engineer-jobgether-81270"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Jobgether</strong></td>
+      <td>Data Integration Technologist</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$129k–177k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/data-integration-technologist-jobgether-18293"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Jobgether</strong></td>
+      <td>Cybersecurity Engineer (Technology Risk Portfolio Analyst)</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$123.8k–300k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/cybersecurity-engineer-technology-risk-portfolio-analyst-jobgether-69317"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Bright Professionals</strong></td>
+      <td>Technisch Manager - Technisch Projectmanager Civiele Techniek</td>
+      <td align="center">🇳🇱&nbsp;NL</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/nl/job/technisch-manager-technisch-projectmanager-civiele-techniek-bright-professionals-46877"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Bright Professionals</strong></td>
+      <td>Specialist Sociaal Domein Onderwijshuisvesting &amp; Wijkregie</td>
+      <td align="center">🇳🇱&nbsp;NL</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/nl/job/specialist-sociaal-domein-onderwijshuisvesting-wijkregie-bright-professionals-70620"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Bright Professionals</strong></td>
+      <td>Senior Software Ontwikkelaar</td>
+      <td align="center">🇳🇱&nbsp;NL</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/nl/job/senior-software-ontwikkelaar-bright-professionals-78692"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Bright Professionals</strong></td>
+      <td>Scrum Master</td>
+      <td align="center">🇳🇱&nbsp;NL</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/nl/job/scrum-master-bright-professionals-92987"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>wynwood tech LLC</strong></td>
+      <td>AEM QA Testers - 100% remote, ASAP, 12+ months</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/global/job/aem-qa-testers-100-remote-asap-12-months-wynwood-tech-31652"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Lifted (an Upwork Company)</strong></td>
+      <td>#117 - Full-Stack Software Engineer (Python / React)</td>
+      <td align="center">🇬🇹&nbsp;GT</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/gt/job/117-full-stack-software-engineer-python-react-lifted-an-upwork-company-41564"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>kostalgroup</strong></td>
+      <td>PLM Berater / Solution Engineer (m/w/d/kA) - CIM Database</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/de/job/plm-berater-solution-engineer-m-w-d-ka-cim-database-kostal-group-19145"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Allianz</strong></td>
+      <td>Projektleiter (m/w/d) Immobilienwirtschaft - Großraum Düsseldorf</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/de/job/projektleiter-m-w-d-immobilienwirtschaft-grossraum-allianz-63696"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Leidos</strong></td>
+      <td>Senior Systems Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$135.2k–244.4k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-systems-engineer-leidos-21699"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>General Dynamics</strong></td>
+      <td>Information Technology/Assurance (IT/IA) Specialist I</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$82.2k–111.2k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/information-technology-assurance-it-ia-specialist-i-general-dynamics-42555"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Texas Health and Human Services Commission</strong></td>
+      <td>Systems Analyst VI</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$7.0k–11.9k/mo</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/systems-analyst-vi-texas-health-and-human-services-70051"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Tempus</strong></td>
+      <td>Senior Software Engineer (Platform Engineering)-Remote, USA</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$130k–150k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-software-engineer-platform-engineering-remote-usa-tempus-81285"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Leidos</strong></td>
+      <td>DevSecOps Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$89.7k–162.2k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/devsecops-engineer-leidos-58914"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Leidos</strong></td>
+      <td>Data Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$75.7k–136.3k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/data-engineer-leidos-44521"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Hexagon AB</strong></td>
+      <td>Senior Software Developer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-software-developer-hexagon-51108"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Heinlein Group</strong></td>
+      <td>IT-Support Mitarbeiter (1st- &amp; 2nd-Level) (m/w/d) für mailbox</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/de/job/it-support-mitarbeiter-1st-2nd-level-m-w-d-fur-mailbox-heinlein-group-65166"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Clera</strong></td>
+      <td>Mid-Level Software Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$140k–160k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/mid-level-software-engineer-clera-74872"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Humana</strong></td>
+      <td>Associate Director, Product Management</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$138.9k–191k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/associate-director-product-management-humana-13037"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Humana</strong></td>
+      <td>Director - Journey Transformation and Service Design</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$150k–206.3k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/director-journey-transformation-and-service-design-humana-86059"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>KPG99 INC</strong></td>
+      <td>Looking for Sr. Python Engineer Remote Job</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/looking-for-sr-python-engineer-remote-job-kpg-99-12989"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Genpact</strong></td>
+      <td>Software Engineer (Python &amp; Shell Scripting)</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$60k–75k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/software-engineer-python-shell-scripting-genpact-18563"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Blackstraw</strong></td>
+      <td>Sr Developer – Python, Data Engineering &amp; AI</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/sr-developer-python-data-engineering-ai-blackstraw-46224"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Avanciers Inc.</strong></td>
+      <td>Backend Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/backend-engineer-avanciers-40101"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>The Amatriot Group</strong></td>
+      <td>Software Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$80k–105k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/software-engineer-the-amatriot-group-11539"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>PMTS INC</strong></td>
+      <td>SAP BTP Integration Engineer</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/global/job/sap-btp-integration-engineer-pmts-70064"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Rubrik</strong></td>
+      <td>Enterprise Sales Engineer</td>
+      <td align="center">🇬🇧&nbsp;GB</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/gb/job/enterprise-sales-engineer-rubrik-23428"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Monks</strong></td>
+      <td>Creative AI Artist</td>
+      <td align="center">🇲🇾&nbsp;MY</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/my/job/creative-ai-artist-monks-86967"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>jobs.pwc.de</strong></td>
+      <td>Trainee AI Transformation - Financial Services (w/m/d)</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/de/job/trainee-ai-transformation-financial-services-w-m-d-jobs-pwc-de-11945"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>myitjob GmbH</strong></td>
+      <td>Senior Solutions Architect Forward Deployment AI (m/w) 100%</td>
+      <td align="center">🇨🇭&nbsp;CH</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ch/job/senior-solutions-architect-forward-deployment-ai-m-w-100-myitjob-39461"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>myitjob GmbH</strong></td>
+      <td>(Junior) Software Engineer C/.NET Last Mile (m/w) 80-100%</td>
+      <td align="center">🇨🇭&nbsp;CH</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ch/job/junior-software-engineer-c-net-last-mile-m-w-80-100-myitjob-27050"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>TraceLink, Inc</strong></td>
+      <td>Solution Consultant (Supply Chain - Agentic Business Processes)</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$121.2k–153.0k/yr</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/us/job/solution-consultant-supply-chain-agentic-business-processes-tracelink-19909"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Tenstorrent</strong></td>
+      <td>Senior Recruiter, Hardware</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$100k–177k/yr</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-recruiter-hardware-tenstorrent-69396"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>N4 Studio</strong></td>
+      <td>Design Lead</td>
+      <td align="center">🇨🇦&nbsp;CA</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ca/job/design-lead-n4-studio-45241"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Helpware</strong></td>
+      <td>AI Support Engineer</td>
+      <td align="center">🇵🇭&nbsp;PH</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ph/job/ai-support-engineer-helpware-37652"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>SERVIER</strong></td>
+      <td>STAGE Data Science Recherche (H/F)</td>
+      <td align="center">🇫🇷&nbsp;FR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/fr/job/stage-data-science-recherche-h-f-servier-32985"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Pitch Aeronautics</strong></td>
+      <td>Meteorology Software Developer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/us/job/meteorology-software-developer-pitch-aeronautics-36202"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>SopraSteria1</strong></td>
+      <td>Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM &amp; RAG</td>
+      <td align="center">🇫🇷&nbsp;FR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/fr/job/stage-ingenieur-e-intelligence-artificielle-ia-generative-sopra-steria-54267"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Veolia</strong></td>
+      <td>Project Manager - Microelectronics</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/us/job/project-manager-microelectronics-veolia-servicios-peru-s-a-c-46477"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Astreya</strong></td>
+      <td>IT End User Support Specialist</td>
+      <td align="center">🇯🇵&nbsp;JP</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/jp/job/it-end-user-support-specialist-astreya-59781"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Lionbridge Games</strong></td>
+      <td>Game Tester (French)</td>
+      <td align="center">🇯🇵&nbsp;JP</td>
+      <td align="right"><code>¥1.4k/hr</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/jp/job/game-tester-french-lionbridge-games-52433"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>G Talent</strong></td>
+      <td>【Software Engineer】JLPT N2 / System Integration × Global Team × Full Remote</td>
+      <td align="center">🇯🇵&nbsp;JP</td>
+      <td align="right"><code>¥3.5M/yr</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/jp/job/software-engineer-jlpt-n2-system-integration-x-global-team-g-talent-45498"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>G Talent</strong></td>
+      <td>【PM/PL】JLPT N2 / AWS Infrastructure × Generative AI Competency Partner × Full Remote</td>
+      <td align="center">🇯🇵&nbsp;JP</td>
+      <td align="right"><code>¥5.0M/yr</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/jp/job/pm-pl-jlpt-n2-aws-infrastructure-x-generative-ai-competency-g-talent-18025"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>REGION VÄSTERNORRLAND</strong></td>
+      <td>Lösningsarkitekt till IT gemen. funktioner, Region Västernorrland</td>
+      <td align="center">🇸🇪&nbsp;SE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/se/job/losningsarkitekt-till-it-gemen-funktioner-region-region-vasternorrland-75760"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Veritaz AB</strong></td>
+      <td>Product OwnerCollaboration Tools(Google Workspace &amp; Slack)- Sweden -Remote</td>
+      <td align="center">🇸🇪&nbsp;SE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/se/job/product-ownercollaboration-tools-google-workspace-slack-veritaz-91586"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Aktion Associates</strong></td>
+      <td>Implementation Project Manager</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/global/job/implementation-project-manager-aktion-associates-41436"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>USETECH</strong></td>
+      <td>Senior QA Fullstack Engineer (C#)</td>
+      <td align="center">🇷🇺&nbsp;RU</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ru/job/senior-qa-fullstack-engineer-c-usetech-30462"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>РУСАЛ</strong></td>
+      <td>Разработчик C# (проект RPA)</td>
+      <td align="center">🇷🇺&nbsp;RU</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ru/job/razrabotchik-c-proekt-rpa-rusal-32296"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Remedy Logic</strong></td>
+      <td>Middle+/ Senior Python Developer</td>
+      <td align="center">🇷🇺&nbsp;RU</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">2d</td>
+      <td align="center"><a href="https://karier.co/ru/job/middle-senior-python-developer-remedy-logic-38078"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Делис Архив</strong></td>
+      <td>ML-инженер (Senior)</td>
+      <td align="center">🇷🇺&nbsp;RU</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/ru/job/ml-inzhener-senior-delis-arkhiv-38661"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>株式会社minival</strong></td>
+      <td>動画クリエイター</td>
+      <td align="center">🇯🇵&nbsp;JP</td>
+      <td align="right"><code>¥3.6M–6.0M/yr</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/jp/job/dong-hua-kurieita-minival-kk-43234"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>IMS Group</strong></td>
+      <td>Softwareentwickler (m/w/i) Automatisierungstechnik</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>€55k–60k/yr</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/de/job/softwareentwickler-m-w-i-automatisierungstechnik-ims-group-88253"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Discoup</strong></td>
+      <td>Senior Applied AI Engineer</td>
+      <td align="center">🇪🇸&nbsp;ES</td>
+      <td align="right"><code>€75k–85k/yr</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/es/job/senior-applied-ai-engineer-discoup-18163"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Capra Asia</strong></td>
+      <td>Graphic Design Intern</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/in/job/graphic-design-intern-capra-asia-86840"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Index</strong></td>
+      <td>IT Administrator</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/in/job/it-administrator-index-64257"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Svea Solar</strong></td>
+      <td>Product Manager - Site &amp; App</td>
+      <td align="center">🇸🇪&nbsp;SE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/se/job/product-manager-site-app-svea-solar-55344"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ROI</strong></td>
+      <td>Product Owner</td>
+      <td align="center">🇬🇧&nbsp;GB</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/gb/job/product-owner-roi-32413"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Dotdigital</strong></td>
+      <td>Technical Support Specialist - Alia</td>
+      <td align="center">🇨🇷&nbsp;CR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/cr/job/technical-support-specialist-alia-dotdigital-45177"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Astek</strong></td>
+      <td>Salesforce Security &amp; Data Governance Architect</td>
+      <td align="center">🇨🇦&nbsp;CA</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/ca/job/salesforce-security-data-governance-architect-astek-94119"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>youriteams</strong></td>
+      <td>Atlassian Cloud Platform Engineer</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/global/job/atlassian-cloud-platform-engineer-youriteams-86989"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Utorg</strong></td>
+      <td>QA Tech Lead / SDET (AI-First, Crypto / Fintech)</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/global/job/qa-tech-lead-sdet-ai-first-crypto-fintech-utorg-90811"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Hitapps</strong></td>
+      <td>Project Manager</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/global/job/project-manager-hitapps-88621"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Crossing Hurdles</strong></td>
+      <td>Python Engineer | $150/hr Remote</td>
+      <td align="center">🇨🇦&nbsp;CA</td>
+      <td align="right"><code>CA$150/hr</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/ca/job/python-engineer-150-hr-remote-crossing-hurdles-63143"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>City Edge Developments</strong></td>
+      <td>Information Technology Help Desk</td>
+      <td align="center">🇪🇬&nbsp;EG</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/eg/job/information-technology-help-desk-city-edge-developments-15946"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Hytera</strong></td>
+      <td>Presales Engineer</td>
+      <td align="center">🇪🇬&nbsp;EG</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/eg/job/presales-engineer-hytera-32663"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>QIZ Security</strong></td>
+      <td>Sales Engineer DACH region</td>
+      <td align="center">🇩🇪&nbsp;DE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/de/job/sales-engineer-dach-region-qiz-security-74323"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Vegatech</strong></td>
+      <td>Senior Product Manager, Core Platform</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-product-manager-core-platform-vegatech-79490"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>MaxHealth</strong></td>
+      <td>Senior Desktop Support Engineer- Greater Tampa</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-desktop-support-engineer-greater-tampa-max-health-78175"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>BAC</strong></td>
+      <td>Blhn- Analista Programador II</td>
+      <td align="center">🇨🇷&nbsp;CR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/cr/job/blhn-analista-programador-ii-bac-29579"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Infoverity</strong></td>
+      <td>Informatica IDMC Integration Developer (India based)</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/global/job/informatica-idmc-integration-developer-india-based-infoverity-10664"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Amrize</strong></td>
+      <td>Technical Service Engineer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$104.2k/yr</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/technical-service-engineer-amrize-36348"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>StateJobsNY</strong></td>
+      <td>Chief Information Security Officer, Ref. #26-16</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/chief-information-security-officer-ref-26-16-statejobsny-36666"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Computer Task Group, Inc</strong></td>
+      <td>Software Engineer II</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$47–78/hr</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/software-engineer-ii-computer-task-group-54090"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Service Global, Inc</strong></td>
+      <td>Desktop Support L1</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/desktop-support-l1-service-global-80008"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Service Global, Inc</strong></td>
+      <td>Desktop Engineer L1</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/desktop-engineer-l1-service-global-65536"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Hexagon AB</strong></td>
+      <td>Field Application Engineer</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/global/job/field-application-engineer-hexagon-62261"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Samaritan Ministries</strong></td>
+      <td>Security Analyst</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$69.3k–104k/yr</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/security-analyst-samaritan-ministries-10433"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Samaritan Ministries</strong></td>
+      <td>Identity &amp; Access Management Analyst</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$69.3k–104k/yr</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/us/job/identity-access-management-analyst-samaritan-ministries-20174"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>AYROSA</strong></td>
+      <td>Python Developer / AI Engineer (Document Processing)</td>
+      <td align="center">🌍 Global</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">4d</td>
+      <td align="center"><a href="https://karier.co/global/job/python-developer-ai-engineer-document-processing-ayrosa-72552"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ZAO Begun</strong></td>
+      <td>AI Engineer</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>$200/hr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/in/job/ai-engineer-zao-begun-56284"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ZAO Begun</strong></td>
+      <td>Developer Advocate</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>$200/hr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/in/job/developer-advocate-zao-begun-77946"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ZAO Begun</strong></td>
+      <td>AI-Native Software Engineer, Paid Expert Panel</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>$200/hr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/in/job/ai-native-software-engineer-paid-expert-panel-zao-begun-44420"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ZAO Begun</strong></td>
+      <td>Full Stack Engineer</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>$200/hr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/in/job/full-stack-engineer-zao-begun-63728"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Atos</strong></td>
+      <td>Administrateur Systèmes et Réseaux F/H</td>
+      <td align="center">🇫🇷&nbsp;FR</td>
+      <td align="right"><code>€40k–50k/yr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/fr/job/administrateur-systemes-et-reseaux-f-h-atos-80478"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Kiddie Academy</strong></td>
+      <td>Graphic Designer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$65k–75k/yr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/us/job/graphic-designer-kiddie-academy-85088"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Crossing Hurdles</strong></td>
+      <td>CNC Programmer | $60/hr Remote</td>
+      <td align="center">🇲🇽&nbsp;MX</td>
+      <td align="right"><code>$40/hr</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/mx/job/cnc-programmer-60-hr-remote-crossing-hurdles-13817"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Jobgether</strong></td>
+      <td>Quality Assurance Confirming Virtual Assistant</td>
+      <td align="center">🇲🇽&nbsp;MX</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/mx/job/quality-assurance-confirming-virtual-assistant-jobgether-10585"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Accely US</strong></td>
+      <td>SAP SD Consultant – S/4HANA Brownfield Migration **Only LATAM Consultants**</td>
+      <td align="center">🇲🇽&nbsp;MX</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/mx/job/sap-sd-consultant-s-4hana-brownfield-migration-only-latam-accely-us-87439"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Xforia Global Talent &amp; Technology Solutions</strong></td>
+      <td>AEM Product Owner - 100% Remote</td>
+      <td align="center">🇲🇽&nbsp;MX</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">5d</td>
+      <td align="center"><a href="https://karier.co/mx/job/aem-product-owner-100-remote-xforia-global-talent-technology-96655"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>DocsDocs Technologies</strong></td>
+      <td>Software Engineer (AI / Automation)</td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>$20/hr</code></td>
+      <td align="center">6d</td>
+      <td align="center"><a href="https://karier.co/in/job/software-engineer-ai-automation-docsdocs-technologies-58545"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Robert Half</strong></td>
+      <td>Experiential Designer</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$30–38/hr</code></td>
+      <td align="center">6d</td>
+      <td align="center"><a href="https://karier.co/us/job/experiential-designer-robert-half-59299"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Robert Half</strong></td>
+      <td>IT/OT Network Administrator</td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$75k–120k/yr</code></td>
+      <td align="center">6d</td>
+      <td align="center"><a href="https://karier.co/us/job/it-ot-network-administrator-robert-half-54858"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div align="center">
+
+**Updated daily at 06:00 UTC via GitHub Actions** · Powered by **[Karier.co](https://karier.co)**
+
+Looking for more remote, hybrid, or on-site roles across every country? Visit **[karier.co/jobs](https://karier.co/jobs)**.
+
+</div>
