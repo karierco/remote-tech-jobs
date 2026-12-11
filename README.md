@@ -6,24 +6,38 @@
 
 # 🌍 Remote Tech Jobs
 
-**Daily auto-updated list of verified remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT roles worldwide.**
+**A daily auto-updated directory of verified remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT roles from companies hiring worldwide.**
 
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--11%2006%3A46%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--11%2007%3A03%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
 [![Active Roles](https://img.shields.io/badge/Active%20Roles-100-10B981?style=flat-square)](https://karier.co/jobs)
 [![Countries](https://img.shields.io/badge/Countries-21%2B-6366F1?style=flat-square)](https://karier.co/jobs)
 [![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-111827?style=flat-square)](https://karier.co)
 
 <p>
-  <a href="https://karier.co/jobs"><strong>Browse All Global Jobs →</strong></a>
+  <a href="#-latest-remote-tech-roles-100"><strong>Jump to Job List ↓</strong></a> ·
+  <a href="https://karier.co/jobs"><strong>Search All Global Jobs →</strong></a>
 </p>
 
 </div>
 
 ---
 
-> ⭐ **Star** or **Watch** this repository to stay updated with fresh remote tech roles every day at **06:00 UTC**.
+## 💡 About This Repository
 
-### 🔎 Explore by Major Market
+Finding legitimate remote tech jobs often means digging through cluttered job boards, expired postings, and misleading "remote" tags. This repository solves that by maintaining a **clean, distraction-free, daily-updated list** of active remote tech positions aggregated by **[Karier.co](https://karier.co)**.
+
+- **What's Included:** Verified remote roles across Software Engineering, Full-Stack, Backend/Frontend, Data & AI/ML, DevOps & Cloud, Cybersecurity, QA, Product Design, and IT Support.
+- **Global Coverage:** Open to candidates across **21+ countries** worldwide (not limited to a single region).
+- **Always Fresh:** Automatically refreshed every day at **06:00 UTC** via GitHub Actions so expired listings drop off and new roles appear at the top.
+- **Salary Transparency:** Displays verified salary ranges whenever disclosed by the employer.
+
+### 🧭 How to Use This List
+1. **Quick Filter:** Press `Ctrl+F` (or `Cmd+F` on Mac) to search by role (`Python`, `DevOps`, `Senior`), company, or country code (`US`, `DE`, `GB`, `SG`, `IN`, `BR`).
+2. **Apply Directly:** Click the blue **Apply** button on any row to view full job details, required skills, and application links on **[Karier.co](https://karier.co)**.
+3. **Stay Updated:** **Star ⭐** or **Watch 👀** this repository to keep fresh remote tech roles in your GitHub feed.
+4. **Need Advanced Filters?** Filter thousands more remote, hybrid, and on-site roles by skill, experience level, or salary at **[karier.co/jobs](https://karier.co/jobs)**.
+
+### 🔎 Browse by Major Market
 🇺🇸 [United States](https://karier.co/us/jobs) · 🇬🇧 [United Kingdom](https://karier.co/gb/jobs) · 🇩🇪 [Germany](https://karier.co/de/jobs) · 🇸🇬 [Singapore](https://karier.co/sg/jobs) · 🇨🇦 [Canada](https://karier.co/ca/jobs) · 🇦🇺 [Australia](https://karier.co/au/jobs) · 🇮🇳 [India](https://karier.co/in/jobs) · 🇸🇦 [Saudi Arabia](https://karier.co/sa/jobs) · 🌍 [All Countries](https://karier.co/jobs)
 
 ---
@@ -847,10 +861,19 @@
 
 ---
 
+## ⚙️ How It Works
+
+This repository is 100% automated using GitHub Actions ([`.github/workflows/update.yml`](.github/workflows/update.yml)) and a lightweight zero-dependency Python script ([`scripts/update_jobs.py`](scripts/update_jobs.py)):
+1. Every day at **06:00 UTC**, the workflow queries the live **Karier.co** job search index for active remote tech listings worldwide.
+2. It filters for verified technology roles, normalizes country flags, salary ranges, and posting ages, and regenerates this `README.md`.
+3. Changes are committed automatically so the list stays up to date without manual intervention.
+
+---
+
 <div align="center">
 
-**Updated daily at 06:00 UTC via GitHub Actions** · Powered by **[Karier.co](https://karier.co)**
+**Maintained by [Karier.co](https://karier.co)** — Global Job Search Engine & Career Platform
 
-Looking for more remote, hybrid, or on-site roles across every country? Visit **[karier.co/jobs](https://karier.co/jobs)**.
+[Explore All Jobs](https://karier.co/jobs) · [GitHub Profile](https://github.com/karierco)
 
 </div>
