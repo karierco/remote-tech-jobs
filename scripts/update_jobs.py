@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fetches verified remote tech jobs from Karier.co API and updates README.md.
+Fetches verified remote tech jobs worldwide from Karier.co API and updates README.md.
 Uses only Python 3 standard library (no external dependencies).
 """
 
@@ -15,17 +15,7 @@ from pathlib import Path
 from typing import Any
 
 API_URL = "https://api.karier.co/v1/jobs/search"
-PRIORITY_COUNTRIES = ["us", "gb", "de", "sg", "ca", "au", "in", "sa"]
-COUNTRY_FLAGS = {
-    "us": "🇺🇸 US",
-    "gb": "🇬🇧 UK",
-    "de": "🇩🇪 DE",
-    "sg": "🇸🇬 SG",
-    "ca": "🇨🇦 CA",
-    "au": "🇦🇺 AU",
-    "in": "🇮🇳 IN",
-    "sa": "🇸🇦 SA",
-}
+
 TECH_DOMAINS = {
     "software_engineering",
     "data_ai",
@@ -37,14 +27,34 @@ TECH_DOMAINS = {
     "engineering",
     "technology",
 }
+
+CURRENCY_SYMBOLS = {
+    "USD": "$",
+    "EUR": "€",
+    "GBP": "£",
+    "CAD": "CA$",
+    "AUD": "A$",
+    "SGD": "S$",
+    "INR": "₹",
+    "JPY": "¥",
+    "CHF": "CHF ",
+    "IDR": "Rp",
+}
+
 MAX_JOBS = 100
+
+
+def country_flag(cc: str) -> str:
+    cc = cc.strip().upper()
+    if len(cc) != 2 or not cc.isalpha():
+        return "🌍"
+    return "".join(chr(0x1F1E6 + ord(ch) - ord("A")) for ch in cc)
 
 
 def fetch_jobs(limit: int = 100, offset: int = 0) -> list[dict[str, Any]]:
     params = urllib.parse.urlencode(
         {
             "mode": "remote",
-            "country": ",".join(PRIORITY_COUNTRIES),
             "limit": str(limit),
             "offset": str(offset),
         }
@@ -70,9 +80,12 @@ def is_remote_tech(job: dict[str, Any]) -> bool:
     return domain in TECH_DOMAINS
 
 
-def escape_md(text: str) -> str:
+def escape_html(text: str) -> str:
     return (
-        text.replace("|", "\\|")
+        text.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
         .replace("\n", " ")
         .replace("\r", " ")
         .strip()
@@ -90,14 +103,17 @@ def format_salary(job: dict[str, Any]) -> str:
 
     def fmt_num(val: float | int) -> str:
         val = float(val)
+        if val >= 1_000_000:
+            return f"{val / 1_000_000:.1f}M"
         if val >= 1000:
             return f"{val / 1000:.0f}k" if val % 1000 == 0 else f"{val / 1000:.1f}k"
         return f"{val:.0f}"
 
+    sym = CURRENCY_SYMBOLS.get(currency, f"{currency} " if currency else "")
     if s_min and s_max and s_min != s_max:
-        rng = f"{fmt_num(s_min)}–{fmt_num(s_max)}"
+        rng = f"{sym}{fmt_num(s_min)}–{fmt_num(s_max)}"
     else:
-        rng = fmt_num(s_min or s_max)
+        rng = f"{sym}{fmt_num(s_min or s_max)}"
 
     suffix = ""
     if period in ("year", "yearly", "annual"):
@@ -107,17 +123,15 @@ def format_salary(job: dict[str, Any]) -> str:
     elif period in ("hour", "hourly"):
         suffix = "/hr"
 
-    return f"{currency} {rng}{suffix}".strip()
+    return f"{rng}{suffix}".strip()
 
 
 def format_location(job: dict[str, Any]) -> str:
     countries = job.get("countries") or []
-    cc = countries[0].lower() if countries else ""
-    if cc in COUNTRY_FLAGS:
-        return f"Remote ({COUNTRY_FLAGS[cc]})"
-    if cc:
-        return f"Remote ({cc.upper()})"
-    return "Remote (Global)"
+    if not countries:
+        return "🌍 Global"
+    cc = countries[0].upper()
+    return f"{country_flag(cc)}&nbsp;{cc}"
 
 
 def job_url(job: dict[str, Any]) -> str:
@@ -127,12 +141,16 @@ def job_url(job: dict[str, Any]) -> str:
     return f"https://karier.co/{cc}/job/{slug}"
 
 
-def format_date(iso_str: str | None) -> str:
+def format_age(iso_str: str | None) -> str:
     if not iso_str:
         return "—"
     try:
         dt = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
-        return dt.strftime("%b %d")
+        delta = datetime.now(timezone.utc) - dt
+        days = max(0, delta.days)
+        if days == 0:
+            return "Today"
+        return f"{days}d"
     except ValueError:
         return "—"
 
@@ -141,66 +159,99 @@ def build_readme(jobs: list[dict[str, Any]]) -> str:
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     badge_date = urllib.parse.quote(now_str.replace("-", "--"))
     count = len(jobs)
+    unique_countries = sorted({(j.get("countries") or ["global"])[0].upper() for j in jobs})
+    country_count = len([c for c in unique_countries if c != "GLOBAL"])
 
-    lines = [
-        "# 🌍 Remote Tech Jobs (Daily Auto-Updated)",
-        "",
-        f"![Last Updated](https://img.shields.io/badge/Updated-{badge_date}-blue) "
-        f"![Active Jobs](https://img.shields.io/badge/Remote%20Tech%20Jobs-{count}-brightgreen) "
-        "[![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-0066ff)](https://karier.co)",
-        "",
-        "A daily auto-updated list of verified **remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT** jobs worldwide — aggregated by **[Karier.co](https://karier.co)**.",
-        "",
-        "> ⭐ **Star or Watch** this repo to get fresh remote tech roles every day.",
-        "",
-        "### Browse More Jobs by Country",
-        "🇺🇸 [United States](https://karier.co/us/jobs) · "
-        "🇬🇧 [United Kingdom](https://karier.co/gb/jobs) · "
-        "🇩🇪 [Germany](https://karier.co/de/jobs) · "
-        "🇸🇬 [Singapore](https://karier.co/sg/jobs) · "
-        "🇨🇦 [Canada](https://karier.co/ca/jobs) · "
-        "🇦🇺 [Australia](https://karier.co/au/jobs) · "
-        "🇮🇳 [India](https://karier.co/in/jobs) · "
-        "🇸🇦 [Saudi Arabia](https://karier.co/sa/jobs)",
-        "",
-        "---",
-        "",
-        f"## Latest Remote Tech Roles ({count})",
-        "",
-        "| Role | Company | Location | Salary | Posted | Apply |",
-        "| :--- | :--- | :--- | :--- | :---: | :---: |",
-    ]
-
+    rows: list[str] = []
     for job in jobs:
-        title = escape_md(job.get("title", ""))
-        company = escape_md(job.get("company") or "Confidential")
+        company = escape_html(job.get("company") or "Confidential")
+        title = escape_html(job.get("title", ""))
         loc = format_location(job)
-        salary = format_salary(job)
-        posted = format_date(job.get("posted_at"))
+        salary = escape_html(format_salary(job))
+        age = format_age(job.get("posted_at"))
         url = job_url(job)
-        lines.append(f"| **{title}** | {company} | {loc} | {salary} | {posted} | [Apply →]({url}) |")
+        rows.append(
+            "    <tr>\n"
+            f"      <td><strong>{company}</strong></td>\n"
+            f"      <td>{title}</td>\n"
+            f"      <td align=\"center\">{loc}</td>\n"
+            f"      <td align=\"right\"><code>{salary}</code></td>\n"
+            f"      <td align=\"center\">{age}</td>\n"
+            f"      <td align=\"center\"><a href=\"{url}\"><img src=\"https://img.shields.io/badge/Apply-0066FF?style=flat-square\" alt=\"Apply\" /></a></td>\n"
+            "    </tr>"
+        )
 
-    lines.extend(
+    table_html = "\n".join(
         [
-            "",
-            "---",
-            "",
-            "## How It Works",
-            "- Updated automatically every day at **06:00 UTC** via GitHub Actions.",
-            "- Sources verified, active remote tech roles from **[Karier.co](https://karier.co)**.",
-            "- Looking for non-remote or more specialized roles? Search thousands of active listings at **[karier.co/jobs](https://karier.co/jobs)**.",
-            "",
+            "<table>",
+            "  <thead>",
+            "    <tr>",
+            "      <th align=\"left\">Company</th>",
+            "      <th align=\"left\">Role</th>",
+            "      <th align=\"center\">Country</th>",
+            "      <th align=\"right\">Salary</th>",
+            "      <th align=\"center\">Age</th>",
+            "      <th align=\"center\">Apply</th>",
+            "    </tr>",
+            "  </thead>",
+            "  <tbody>",
+            *rows,
+            "  </tbody>",
+            "</table>",
         ]
     )
 
-    return "\n".join(lines)
+    return f"""<div align="center">
+
+<a href="https://karier.co">
+  <img src="https://karier.co/karier-logo.png" alt="Karier.co" height="44" />
+</a>
+
+# 🌍 Remote Tech Jobs
+
+**Daily auto-updated list of verified remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT roles worldwide.**
+
+[![Last Updated](https://img.shields.io/badge/Updated-{badge_date}-0066FF?style=flat-square)](https://karier.co/jobs)
+[![Active Roles](https://img.shields.io/badge/Active%20Roles-{count}-10B981?style=flat-square)](https://karier.co/jobs)
+[![Countries](https://img.shields.io/badge/Countries-{country_count}%2B-6366F1?style=flat-square)](https://karier.co/jobs)
+[![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-111827?style=flat-square)](https://karier.co)
+
+<p>
+  <a href="https://karier.co/jobs"><strong>Browse All Global Jobs →</strong></a>
+</p>
+
+</div>
+
+---
+
+> ⭐ **Star** or **Watch** this repository to stay updated with fresh remote tech roles every day at **06:00 UTC**.
+
+### 🔎 Explore by Major Market
+🇺🇸 [United States](https://karier.co/us/jobs) · 🇬🇧 [United Kingdom](https://karier.co/gb/jobs) · 🇩🇪 [Germany](https://karier.co/de/jobs) · 🇸🇬 [Singapore](https://karier.co/sg/jobs) · 🇨🇦 [Canada](https://karier.co/ca/jobs) · 🇦🇺 [Australia](https://karier.co/au/jobs) · 🇮🇳 [India](https://karier.co/in/jobs) · 🇸🇦 [Saudi Arabia](https://karier.co/sa/jobs) · 🌍 [All Countries](https://karier.co/jobs)
+
+---
+
+## 📋 Latest Remote Tech Roles ({count})
+
+{table_html}
+
+---
+
+<div align="center">
+
+**Updated daily at 06:00 UTC via GitHub Actions** · Powered by **[Karier.co](https://karier.co)**
+
+Looking for more remote, hybrid, or on-site roles across every country? Visit **[karier.co/jobs](https://karier.co/jobs)**.
+
+</div>
+"""
 
 
 def main() -> None:
     collected: list[dict[str, Any]] = []
     seen_slugs: set[str] = set()
 
-    for page in range(5):
+    for page in range(6):
         hits = fetch_jobs(limit=100, offset=page * 100)
         if not hits:
             break
