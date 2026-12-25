@@ -8,9 +8,9 @@
 
 **A daily auto-updated directory of verified remote software engineering, AI/ML, DevOps, cloud, cybersecurity, and IT roles from companies hiring worldwide.**
 
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--24%2006%3A42%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--25%2006%3A45%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
 [![Active Roles](https://img.shields.io/badge/Active%20Roles-100-10B981?style=flat-square)](https://karier.co/jobs)
-[![Countries](https://img.shields.io/badge/Countries-20%2B-6366F1?style=flat-square)](https://karier.co/jobs)
+[![Countries](https://img.shields.io/badge/Countries-21%2B-6366F1?style=flat-square)](https://karier.co/jobs)
 [![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-111827?style=flat-square)](https://karier.co)
 
 <p>
@@ -27,7 +27,7 @@
 Finding legitimate remote tech jobs often means digging through cluttered job boards, expired postings, and misleading "remote" tags. This repository solves that by maintaining a **clean, distraction-free, daily-updated list** of active remote tech positions aggregated by **[Karier.co](https://karier.co)**.
 
 - **What's Included:** Verified remote roles across Software Engineering, Full-Stack, Backend/Frontend, Data & AI/ML, DevOps & Cloud, Cybersecurity, QA, Product Design, and IT Support.
-- **Global Coverage:** Open to candidates across **20+ countries** worldwide (not limited to a single region).
+- **Global Coverage:** Open to candidates across **21+ countries** worldwide (not limited to a single region).
 - **Always Fresh:** Automatically refreshed every day at **06:00 UTC** via GitHub Actions so expired listings drop off and new roles appear at the top.
 - **Salary Transparency:** Displays verified salary ranges whenever disclosed by the employer.
 
@@ -57,11 +57,171 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
   </thead>
   <tbody>
     <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/cloud-system-engineer-iii-gama-1-technologies-24616">Cloud System Engineer III</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/cloud-system-engineer-iii-gama-1-technologies-24616"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/it-security-specialist-iii-gama-1-technologies-59917">IT Security Specialist III</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/it-security-specialist-iii-gama-1-technologies-59917"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/project-manager-iii-gama-1-technologies-54774">Project Manager III</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/project-manager-iii-gama-1-technologies-54774"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/cloud-computing-specialist-iv-gama-1-technologies-31272">Cloud Computing Specialist IV</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/cloud-computing-specialist-iv-gama-1-technologies-31272"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/scientific-programmer-iv-gama-1-technologies-56294">Scientific Programmer IV</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/scientific-programmer-iv-gama-1-technologies-56294"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>GAMA-1 Technologies</strong></td>
+      <td><a href="https://karier.co/us/job/system-administrator-ii-sharepoint-gama-1-technologies-16152">System Administrator II – SharePoint</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/system-administrator-ii-sharepoint-gama-1-technologies-16152"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Streamax</strong></td>
+      <td><a href="https://karier.co/in/job/technical-support-engineer-india-streamax-18897">Technical support engineer --India</a></td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/in/job/technical-support-engineer-india-streamax-18897"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Andela</strong></td>
+      <td><a href="https://karier.co/es/job/business-analyst-andela-85483">Business Analyst</a></td>
+      <td align="center">🇪🇸&nbsp;ES</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/es/job/business-analyst-andela-85483"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>HELIONT</strong></td>
+      <td><a href="https://karier.co/it/job/data-analyst-heliont-78647">Data Analyst</a></td>
+      <td align="center">🇮🇹&nbsp;IT</td>
+      <td align="right"><code>€32k–36k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/it/job/data-analyst-heliont-78647"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Capital Technology Group</strong></td>
+      <td><a href="https://karier.co/us/job/scrum-master-capital-technology-group-90104">Scrum Master</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$100k–120k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/scrum-master-capital-technology-group-90104"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Capital Technology Group</strong></td>
+      <td><a href="https://karier.co/us/job/devops-data-engineer-capital-technology-group-58619">DevOps/Data Engineer</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$110k–130k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/devops-data-engineer-capital-technology-group-58619"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Capital Technology Group</strong></td>
+      <td><a href="https://karier.co/us/job/senior-ruby-on-rails-engineer-capital-technology-group-72203">Senior Ruby on Rails Engineer</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$120k–150k/yr</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-ruby-on-rails-engineer-capital-technology-group-72203"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Arctic Wolf</strong></td>
+      <td><a href="https://karier.co/in/job/lead-people-technology-analyst-arctic-wolf-52762">Lead People Technology Analyst</a></td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/in/job/lead-people-technology-analyst-arctic-wolf-52762"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Arctic Wolf</strong></td>
+      <td><a href="https://karier.co/in/job/senior-people-technology-analyst-arctic-wolf-75933">Senior People Technology Analyst</a></td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/in/job/senior-people-technology-analyst-arctic-wolf-75933"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>TriNet</strong></td>
+      <td><a href="https://karier.co/us/job/lead-data-product-manager-trinet-80519">Lead Data Product Manager</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$108.7k–217.4k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/lead-data-product-manager-trinet-80519"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>eisneramper</strong></td>
+      <td><a href="https://karier.co/in/job/outsourced-it-technical-consultant-eisneramper-61528">Outsourced IT Technical Consultant</a></td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/in/job/outsourced-it-technical-consultant-eisneramper-61528"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Synchrony Financial</strong></td>
+      <td><a href="https://karier.co/in/job/avp-office-of-agile-analytics-analyst-l10-synchrony-financial-85789">AVP, Office of Agile – Analytics Analyst (L10)</a></td>
+      <td align="center">🇮🇳&nbsp;IN</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/in/job/avp-office-of-agile-analytics-analyst-l10-synchrony-financial-85789"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>scholastic</strong></td>
+      <td><a href="https://karier.co/us/job/senior-data-engineer-scholastic-49525">Senior Data Engineer</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$193.5k–203k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/us/job/senior-data-engineer-scholastic-49525"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Vertex</strong></td>
+      <td><a href="https://karier.co/ca/job/principal-technical-program-manager-compliance-return-vertex-89473">Principal Technical Program Manager (Compliance &amp; Return)</a></td>
+      <td align="center">🇨🇦&nbsp;CA</td>
+      <td align="right"><code>CA$138.8k–180.5k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/ca/job/principal-technical-program-manager-compliance-return-vertex-89473"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Vertex</strong></td>
+      <td><a href="https://karier.co/br/job/web-platform-engineer-iii-headless-cms-platform-vertex-36107">Web Platform Engineer III (Headless CMS Platform)</a></td>
+      <td align="center">🇧🇷&nbsp;BR</td>
+      <td align="right"><code>BRL 161.5k–218.0k/yr</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/br/job/web-platform-engineer-iii-headless-cms-platform-vertex-36107"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
       <td><strong>VBeyond Corporation</strong></td>
       <td><a href="https://karier.co/us/job/network-engineer-vbeyond-80785">Network Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/us/job/network-engineer-vbeyond-80785"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -69,7 +229,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/clinical-systems-analyst-i-kaniksu-community-health-78431">Clinical Systems Analyst I</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/us/job/clinical-systems-analyst-i-kaniksu-community-health-78431"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -77,7 +237,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/embedded-account-manager-sibylline-12869">Embedded Account Manager</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$147.8k/yr</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/us/job/embedded-account-manager-sibylline-12869"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -85,7 +245,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/lead-analytics-engineer-youth-enrichment-brands-27232">Lead Analytics Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/us/job/lead-analytics-engineer-youth-enrichment-brands-27232"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -93,7 +253,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/de/job/software-ai-engineer-m-w-d-fur-automatisierung-ki-tools-und-sander-gmbh-performance-in-12872">Software &amp; AI Engineer (m/w/d) für Automatisierung, KI-Tools und physische KI</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/de/job/software-ai-engineer-m-w-d-fur-automatisierung-ki-tools-und-sander-gmbh-performance-in-12872"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -101,7 +261,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/help-desk-technician-tier-ii-t-t-16581">Help Desk Technician Tier II</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/us/job/help-desk-technician-tier-ii-t-t-16581"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -109,7 +269,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/pl/job/full-stack-net-azure-engineer-intelligenz-it-66396">Full Stack .NET Azure Engineer</a></td>
       <td align="center">🇵🇱&nbsp;PL</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/pl/job/full-stack-net-azure-engineer-intelligenz-it-66396"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -117,7 +277,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/pl/job/full-stack-senior-software-engineer-intelligenz-it-42563">Full Stack Senior Software Engineer</a></td>
       <td align="center">🇵🇱&nbsp;PL</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/pl/job/full-stack-senior-software-engineer-intelligenz-it-42563"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -125,7 +285,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/pl/job/full-stack-ai-solution-engineer-azure-net-react-intelligenz-it-25069">Full Stack AI Solution Engineer (Azure, .NET, React)</a></td>
       <td align="center">🇵🇱&nbsp;PL</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/pl/job/full-stack-ai-solution-engineer-azure-net-react-intelligenz-it-25069"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -133,7 +293,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/sg/job/it-support-specialist-singapore-metabit-63930">IT Support Specialist - Singapore</a></td>
       <td align="center">🇸🇬&nbsp;SG</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/sg/job/it-support-specialist-singapore-metabit-63930"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -141,7 +301,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/id/job/senior-executive-assistant-project-coordinator-alamora-27575">Senior Executive Assistant &amp; Project Coordinator</a></td>
       <td align="center">🇮🇩&nbsp;ID</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/id/job/senior-executive-assistant-project-coordinator-alamora-27575"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -149,7 +309,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/co/job/product-owner-sr-siigo-93159">Product Owner Sr</a></td>
       <td align="center">🇨🇴&nbsp;CO</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/co/job/product-owner-sr-siigo-93159"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -157,7 +317,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/au/job/software-integration-engineer-barayamal-42825">Software Integration Engineer</a></td>
       <td align="center">🇦🇺&nbsp;AU</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/au/job/software-integration-engineer-barayamal-42825"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -165,7 +325,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/gb/job/technical-product-owner-harris-computer-52934">Technical Product Owner</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>£60k–70k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/gb/job/technical-product-owner-harris-computer-52934"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -173,7 +333,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/gb/job/project-manager-harris-computer-19787">Project Manager</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/gb/job/project-manager-harris-computer-19787"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -181,7 +341,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/gb/job/application-support-analyst-mri-software-70766">Application Support Analyst</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/gb/job/application-support-analyst-mri-software-70766"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -189,7 +349,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/devsecops-openshift-engineer-ii-fem-maximo-ddcdine-44218">DevSecOps/OpenShift Engineer II--FEM/Maximo</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/devsecops-openshift-engineer-ii-fem-maximo-ddcdine-44218"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -197,7 +357,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/senior-software-integration-engineer-fmxc2-ddcdine-14920">Senior Software/Integration Engineer--FMxC2</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-software-integration-engineer-fmxc2-ddcdine-14920"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -205,7 +365,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/software-developer-ii-fmxc2-ddcdine-90003">Software Developer II--FMxC2</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/software-developer-ii-fmxc2-ddcdine-90003"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -213,7 +373,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/software-developer-ii-pams-java-and-net-ddcdine-69133">Software Developer II--PAMS/Java and .NET</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/software-developer-ii-pams-java-and-net-ddcdine-69133"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -221,7 +381,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/junior-software-developer-imds-cdb-msm-ddcdine-99331">Junior Software Developer--IMDS CDB/MSM</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/junior-software-developer-imds-cdb-msm-ddcdine-99331"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -229,7 +389,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/senior-azure-devsecops-engineer-imds-ddcdine-49346">Senior Azure DevSecOps Engineer--IMDS</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-azure-devsecops-engineer-imds-ddcdine-49346"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -237,7 +397,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/technical-project-lead-ddcdine-87454">Technical Project Lead</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/technical-project-lead-ddcdine-87454"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -245,7 +405,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/senior-aws-devsecops-engineer-pams-ddcdine-25520">Senior AWS DevSecOps Engineer--PAMS</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-aws-devsecops-engineer-pams-ddcdine-25520"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -253,7 +413,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/sr-cloud-migration-devsecops-engineer-fmxc2-ddcdine-71601">Sr. Cloud Migration/DevSecOps Engineer--FMxC2</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/sr-cloud-migration-devsecops-engineer-fmxc2-ddcdine-71601"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -261,7 +421,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/maximo-independent-test-engineer-ii-fem-ddcdine-27996">Maximo/Independent Test Engineer II--FEM</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/maximo-independent-test-engineer-ii-fem-ddcdine-27996"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -269,7 +429,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/migration-independent-test-engineer-ii-fmxc2-ddcdine-24366">Migration/Independent Test Engineer II--FMxC2</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/migration-independent-test-engineer-ii-fmxc2-ddcdine-24366"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -277,7 +437,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/warranty-senior-product-manager-porch-group-26953">Warranty Senior Product Manager</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$135k–189k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/warranty-senior-product-manager-porch-group-26953"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -285,7 +445,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/br/job/cybersecurity-challenge-expert-tryhackme-crewlia-53894">Cybersecurity Challenge Expert (TryHackMe)</a></td>
       <td align="center">🇧🇷&nbsp;BR</td>
       <td align="right"><code>$60/hr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/br/job/cybersecurity-challenge-expert-tryhackme-crewlia-53894"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -293,7 +453,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/br/job/media-programmer-audio-video-graphics-3d-crewlia-99603">Media Programmer (Audio, Video, Graphics &amp; 3D)</a></td>
       <td align="center">🇧🇷&nbsp;BR</td>
       <td align="right"><code>$60/hr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/br/job/media-programmer-audio-video-graphics-3d-crewlia-99603"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -301,7 +461,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/director-of-information-technology-security-exodigo-87700">Director of Information Technology &amp; Security</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$250k–300k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/director-of-information-technology-security-exodigo-87700"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -309,7 +469,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/fr/job/operations-tools-analytics-intern-electra-57491">Operations Tools &amp; Analytics Intern</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/fr/job/operations-tools-analytics-intern-electra-57491"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -317,7 +477,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/fr/job/chef-fe-de-projets-courants-faibles-systemes-d-exploitation-setec-78633">Chef(fe) de projets courants faibles - systèmes d'exploitation transport</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/fr/job/chef-fe-de-projets-courants-faibles-systemes-d-exploitation-setec-78633"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -325,7 +485,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/fr/job/chef-fe-de-projets-courants-faibles-systemes-de-transport-setec-62351">Chef(fe) de Projets courants faibles systèmes de transport urbain</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/fr/job/chef-fe-de-projets-courants-faibles-systemes-de-transport-setec-62351"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -333,7 +493,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/employee-benefits-project-manager-strategic-capabilities-alliant-insurance-services-36620">Employee Benefits Project Manager - Strategic Capabilities</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/employee-benefits-project-manager-strategic-capabilities-alliant-insurance-services-36620"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -341,7 +501,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ph/job/salesforce-functional-consultant-aether-global-technology-87947">Salesforce Functional Consultant</a></td>
       <td align="center">🇵🇭&nbsp;PH</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/ph/job/salesforce-functional-consultant-aether-global-technology-87947"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -349,7 +509,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ph/job/information-technology-specialist-pctech-45836">Information Technology Specialist</a></td>
       <td align="center">🇵🇭&nbsp;PH</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/ph/job/information-technology-specialist-pctech-45836"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -357,7 +517,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/dk/job/assisterende-projektleder-til-facility-management-kobenhavns-professionshojskole-53824">Assisterende projektleder til Facility Management - barselsvikar</a></td>
       <td align="center">🇩🇰&nbsp;DK</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/dk/job/assisterende-projektleder-til-facility-management-kobenhavns-professionshojskole-53824"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -365,7 +525,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/dk/job/erfaren-projektleder-til-energi-og-klimaprojekter-ved-hvidovre-kommune-56156">Erfaren projektleder til energi- og klimaprojekter ved ejendomsområdet</a></td>
       <td align="center">🇩🇰&nbsp;DK</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/dk/job/erfaren-projektleder-til-energi-og-klimaprojekter-ved-hvidovre-kommune-56156"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -373,7 +533,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/test-automation-engineer-mid-general-dynamics-information-10703">Test Automation Engineer - Mid</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$113.4k–153.4k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/test-automation-engineer-mid-general-dynamics-information-10703"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -381,7 +541,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/data-engineer-api-etl-general-dynamics-information-23598">Data Engineer - API / ETL</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$106.2k–143.8k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/data-engineer-api-etl-general-dynamics-information-23598"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -389,7 +549,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/de/job/informatikerin-informatiker-fachinformatikerin-scheidt-bachmann-66617">Informatikerin / Informatiker / Fachinformatikerin / Fachinformatiker / IT Systemelektronikerin / IT</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/de/job/informatikerin-informatiker-fachinformatikerin-scheidt-bachmann-66617"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -397,7 +557,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/senior-business-systems-analyst-university-of-colorado-anschutz-54014">Senior Business Systems Analyst</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$88k–92k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-business-systems-analyst-university-of-colorado-anschutz-54014"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -405,7 +565,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/full-stack-developer-careers-actalentservices-com-18687">Full Stack Developer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$154.3k–280k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/full-stack-developer-careers-actalentservices-com-18687"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -413,7 +573,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/associate-director-compliance-monitoring-data-analytics-revolution-medicines-11951">Associate Director, Compliance Monitoring &amp; Data Analytics</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$177k–221k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/associate-director-compliance-monitoring-data-analytics-revolution-medicines-11951"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -421,7 +581,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/solutions-engineer-intern-unanet-21985">Solutions Engineer Intern</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$20/hr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/solutions-engineer-intern-unanet-21985"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -429,7 +589,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/es/job/tfm-optimizacion-energetica-de-edar-mediante-simulacion-e-ceit-75966">TFM- Optimización energética de EDAR mediante simulación e inteligencia artificial</a></td>
       <td align="center">🇪🇸&nbsp;ES</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/es/job/tfm-optimizacion-energetica-de-edar-mediante-simulacion-e-ceit-75966"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -437,7 +597,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/nl/job/scrum-master-mr-deltafibernederland-57128">Scrum Master (Mr.)</a></td>
       <td align="center">🇳🇱&nbsp;NL</td>
       <td align="right"><code>€3.7k–5.3k/mo</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/nl/job/scrum-master-mr-deltafibernederland-57128"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -445,7 +605,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/tw/job/program-manager-rgp-asia-pacific-35678">Program Manager</a></td>
       <td align="center">🇹🇼&nbsp;TW</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/tw/job/program-manager-rgp-asia-pacific-35678"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -453,7 +613,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/pl/job/analityk-biznesowy-qabird-42253">Analityk Biznesowy</a></td>
       <td align="center">🇵🇱&nbsp;PL</td>
       <td align="right"><code>PLN 140–180/hr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/pl/job/analityk-biznesowy-qabird-42253"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -461,7 +621,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/technical-product-owner-broadcast-music-20358">Technical Product Owner</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/us/job/technical-product-owner-broadcast-music-20358"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -469,7 +629,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/in/job/senior-business-analyst-haparz-93009">Senior Business Analyst</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>₹2.0M–4.5M/yr</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/in/job/senior-business-analyst-haparz-93009"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -477,7 +637,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/au/job/av-support-engineer-microsoft-teams-rooms-generation-e-59316">AV Support Engineer - Microsoft Teams Rooms</a></td>
       <td align="center">🇦🇺&nbsp;AU</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/au/job/av-support-engineer-microsoft-teams-rooms-generation-e-59316"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -485,7 +645,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/gb/job/project-manager-balfour-beatty-us-51951">Project Manager</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/gb/job/project-manager-balfour-beatty-us-51951"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -493,7 +653,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/fr/job/monteur-video-freelance-reels-tiktok-publicites-h-f-koole-studio-29379">Monteur vidéo freelance – Reels, TikTok &amp; publicités (H/F)</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/fr/job/monteur-video-freelance-reels-tiktok-publicites-h-f-koole-studio-29379"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -501,7 +661,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/fr/job/developpeur-java-confirme-h-f-strasbourg-atos-30727">Développeur Java Confirmé (H/F) - Strasbourg</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>€38k–48k/yr</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/fr/job/developpeur-java-confirme-h-f-strasbourg-atos-30727"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -509,7 +669,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/my/job/principal-solution-consultant-open-systems-international-37064">Principal Solution Consultant</a></td>
       <td align="center">🇲🇾&nbsp;MY</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/my/job/principal-solution-consultant-open-systems-international-37064"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -517,7 +677,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/physical-design-engineer-cerebras-systems-15714">Physical Design Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$180k–280k/yr</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/us/job/physical-design-engineer-cerebras-systems-15714"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -525,7 +685,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/accelerator-architect-palo-alto-networks-29773">Accelerator Architect</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/us/job/accelerator-architect-palo-alto-networks-29773"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -533,7 +693,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/in/job/senior-technical-support-engineer-platinum-support-sase-palo-alto-networks-19633">Senior Technical Support Engineer - Platinum Support (SASE)</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/in/job/senior-technical-support-engineer-platinum-support-sase-palo-alto-networks-19633"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -541,7 +701,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/br/job/especialista-de-cx-intelligence-jobgether-25777">Especialista de CX Intelligence</a></td>
       <td align="center">🇧🇷&nbsp;BR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/br/job/especialista-de-cx-intelligence-jobgether-25777"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -549,7 +709,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/br/job/senior-product-analyst-jobgether-76526">Senior Product Analyst</a></td>
       <td align="center">🇧🇷&nbsp;BR</td>
       <td align="right"><code>$90k/yr</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/br/job/senior-product-analyst-jobgether-76526"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -557,7 +717,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/mx/job/solution-consultant-dalet-80578">Solution Consultant</a></td>
       <td align="center">🇲🇽&nbsp;MX</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/mx/job/solution-consultant-dalet-80578"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -565,7 +725,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/engineering-manager-usage-and-delivery-zillow-83350">Engineering Manager, Usage and Delivery</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$177.5k–283.5k/yr</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/us/job/engineering-manager-usage-and-delivery-zillow-83350"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -573,7 +733,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ca/job/staff-machine-learning-engineer-pricing-and-customization-jobgether-73617">Staff Machine Learning Engineer, Pricing and Customization</a></td>
       <td align="center">🇨🇦&nbsp;CA</td>
       <td align="right"><code>CA$350k–400k/yr</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/ca/job/staff-machine-learning-engineer-pricing-and-customization-jobgether-73617"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -581,7 +741,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ca/job/data-engineer-level-2-jobgether-52581">Data Engineer- Level 2</a></td>
       <td align="center">🇨🇦&nbsp;CA</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/ca/job/data-engineer-level-2-jobgether-52581"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -589,7 +749,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ca/job/senior-staff-data-engineer-jobgether-25752">Senior Staff Data Engineer</a></td>
       <td align="center">🇨🇦&nbsp;CA</td>
       <td align="right"><code>CA$380k–450k/yr</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/ca/job/senior-staff-data-engineer-jobgether-25752"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -597,7 +757,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/data-analyst-apex-systems-10019">Data Analyst</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/us/job/data-analyst-apex-systems-10019"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -605,7 +765,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/it-project-manager-ge-muse-apex-systems-18749">IT Project Manager - GE Muse</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/us/job/it-project-manager-ge-muse-apex-systems-18749"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -613,7 +773,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/founding-partner-solutions-architect-prior-labs-12895">Founding Partner Solutions Architect</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/founding-partner-solutions-architect-prior-labs-12895"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -621,7 +781,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/de/job/projektmanager-m-w-d-produkt-und-prozessmanagement-ids-logistik-51342">Projektmanager (m/w/d) Produkt- und Prozessmanagement | Schwerpunkt Digitalisierung &amp; IT</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/de/job/projektmanager-m-w-d-produkt-und-prozessmanagement-ids-logistik-51342"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -629,7 +789,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/principal-product-manager-enterprise-data-solutions-toast-70530">Principal Product Manager (Enterprise Data Solutions)</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$149k–304k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/principal-product-manager-enterprise-data-solutions-toast-70530"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -637,7 +797,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/ai-product-architect-nymbus-15166">AI Product Architect</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/ai-product-architect-nymbus-15166"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -645,7 +805,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/corporate-accounting-program-manager-anthropic-16890">Corporate Accounting Program Manager</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$500/mo</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/corporate-accounting-program-manager-anthropic-16890"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -653,7 +813,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/staff-security-engineer-cloud-security-operations-anvilogic-50975">Staff Security Engineer (Cloud &amp; Security Operations)</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$190k–230k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/staff-security-engineer-cloud-security-operations-anvilogic-50975"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -661,7 +821,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/director-of-application-security-alpha-sense-57470">Director of Application Security</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$230k–275k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/director-of-application-security-alpha-sense-57470"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -669,7 +829,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/project-manager-professional-services-onapsis-60765">Project Manager - Professional Services</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/project-manager-professional-services-onapsis-60765"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -677,7 +837,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ch/job/it-support-specialist-m-w-d-100-recruitingapp-3006-umantis-com-62252">IT Support Specialist (m/w/d) 100%</a></td>
       <td align="center">🇨🇭&nbsp;CH</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/ch/job/it-support-specialist-m-w-d-100-recruitingapp-3006-umantis-com-62252"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -685,7 +845,7 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/us/job/manager-customer-support-technical-cloud-pacific-time-onestream-98692">Manager, Customer Support - Technical/Cloud (Pacific Time)</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$86k–112k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/manager-customer-support-technical-cloud-pacific-time-onestream-98692"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -693,168 +853,8 @@ Finding legitimate remote tech jobs often means digging through cluttered job bo
       <td><a href="https://karier.co/ca/job/senior-software-engineer-backend-pba-core-affirm-92183">Senior Software Engineer, Backend (PBA - Core)</a></td>
       <td align="center">🇨🇦&nbsp;CA</td>
       <td align="right"><code>CA$153k–213k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/ca/job/senior-software-engineer-backend-pba-core-affirm-92183"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Affirm</strong></td>
-      <td><a href="https://karier.co/us/job/senior-software-engineer-backend-pba-core-affirm-61390">Senior Software Engineer, Backend (PBA - Core)</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>$195k–255k/yr</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/us/job/senior-software-engineer-backend-pba-core-affirm-61390"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Mitratech</strong></td>
-      <td><a href="https://karier.co/us/job/legal-ai-deployment-strategist-mitratech-43405">Legal AI Deployment Strategist</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>$145k–165k/yr</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/us/job/legal-ai-deployment-strategist-mitratech-43405"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Affirm</strong></td>
-      <td><a href="https://karier.co/us/job/security-risk-management-lead-security-risk-compliance-affirm-42015">Security Risk Management Lead (Security Risk &amp; Compliance)</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>$165k–225k/yr</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/us/job/security-risk-management-lead-security-risk-compliance-affirm-42015"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Gravis Robotics</strong></td>
-      <td><a href="https://karier.co/ch/job/senior-software-engineer-tech-lead-real-time-3d-ui-gravis-robotics-11808">Senior Software Engineer / Tech Lead (Real-time 3D UI)</a></td>
-      <td align="center">🇨🇭&nbsp;CH</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/ch/job/senior-software-engineer-tech-lead-real-time-3d-ui-gravis-robotics-11808"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Carlisle</strong></td>
-      <td><a href="https://karier.co/us/job/lead-salesforce-developer-cwt-carlisle-56271">Lead Salesforce Developer - CWT</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/us/job/lead-salesforce-developer-cwt-carlisle-56271"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>AntonPaar1</strong></td>
-      <td><a href="https://karier.co/de/job/senior-systems-engineer-optische-messsysteme-w-m-d-antonpaar1-57108">Senior Systems Engineer – Optische Messsysteme (w/m/d)</a></td>
-      <td align="center">🇩🇪&nbsp;DE</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/de/job/senior-systems-engineer-optische-messsysteme-w-m-d-antonpaar1-57108"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Audi Business Innovation</strong></td>
-      <td><a href="https://karier.co/de/job/lead-artist-m-w-d-automotive-visualization-audi-business-innovation-14768">Lead Artist (m/w/d) – Automotive Visualization</a></td>
-      <td align="center">🇩🇪&nbsp;DE</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/de/job/lead-artist-m-w-d-automotive-visualization-audi-business-innovation-14768"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>glassdollar</strong></td>
-      <td><a href="https://karier.co/de/job/security-engineer-m-f-d-glassdollar-67079">Security Engineer (m/f/d)</a></td>
-      <td align="center">🇩🇪&nbsp;DE</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
-      <td align="center"><a href="https://karier.co/de/job/security-engineer-m-f-d-glassdollar-67079"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Jobgether</strong></td>
-      <td><a href="https://karier.co/gb/job/associate-director-data-scientist-signal-processing-jobgether-31939">Associate Director Data Scientist - Signal Processing</a></td>
-      <td align="center">🇬🇧&nbsp;GB</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/gb/job/associate-director-data-scientist-signal-processing-jobgether-31939"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>ShopQuick</strong></td>
-      <td><a href="https://karier.co/gb/job/artificial-intelligence-engineer-shopquick-37947">Artificial Intelligence Engineer</a></td>
-      <td align="center">🇬🇧&nbsp;GB</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/gb/job/artificial-intelligence-engineer-shopquick-37947"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Jobgether</strong></td>
-      <td><a href="https://karier.co/de/job/adoption-specialist-infrastructure-agentic-jobgether-42701">Adoption Specialist - Infrastructure &amp; Agentic</a></td>
-      <td align="center">🇩🇪&nbsp;DE</td>
-      <td align="right"><code>€180k–275k/yr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/de/job/adoption-specialist-infrastructure-agentic-jobgether-42701"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Universal Music Group Careers</strong></td>
-      <td><a href="https://karier.co/us/job/universal-music-group-2027-summer-internship-program-brand-universal-music-group-careers-40033">Universal Music Group 2027 Summer Internship Program: Brand &amp; Label Opportunities: Creative (Multiple Locations</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>$15–20/hr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/us/job/universal-music-group-2027-summer-internship-program-brand-universal-music-group-careers-40033"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Universal Music Group Careers</strong></td>
-      <td><a href="https://karier.co/us/job/universal-music-group-2027-summer-internship-program-global-universal-music-group-careers-49638">Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)</a></td>
-      <td align="center">🇺🇸&nbsp;US</td>
-      <td align="right"><code>$20/hr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/us/job/universal-music-group-2027-summer-internship-program-global-universal-music-group-careers-49638"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>firstadvantage</strong></td>
-      <td><a href="https://karier.co/in/job/customer-success-solution-engineer-first-advantage-17644">Customer Success Solution Engineer</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/in/job/customer-success-solution-engineer-first-advantage-17644"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Goldman Sachs</strong></td>
-      <td><a href="https://karier.co/sg/job/foundation-engineering-ddi-devops-systems-engineer-vice-goldman-sachs-34922">Foundation Engineering, DDI DevOps, Systems Engineer, Vice President, Singapore</a></td>
-      <td align="center">🇸🇬&nbsp;SG</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/sg/job/foundation-engineering-ddi-devops-systems-engineer-vice-goldman-sachs-34922"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Honeywell International</strong></td>
-      <td><a href="https://karier.co/in/job/advanced-software-engr-honeywell-international-46662">Advanced Software Engr</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/in/job/advanced-software-engr-honeywell-international-46662"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>EAC Consulting Group</strong></td>
-      <td><a href="https://karier.co/gb/job/helpdesk-technician-eac-consulting-group-13121">Helpdesk Technician</a></td>
-      <td align="center">🇬🇧&nbsp;GB</td>
-      <td align="right"><code>£32k/yr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/gb/job/helpdesk-technician-eac-consulting-group-13121"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Stefanini Philippines, Inc.</strong></td>
-      <td><a href="https://karier.co/in/job/senior-azure-devops-engineer-stefanini-philippines-59767">Senior Azure DevOps Engineer</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>$75–80/hr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/in/job/senior-azure-devops-engineer-stefanini-philippines-59767"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Stefanini Philippines, Inc.</strong></td>
-      <td><a href="https://karier.co/in/job/senior-defense-it-program-manager-stefanini-philippines-21287">Senior Defense IT Program Manager</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>$61–66/hr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/in/job/senior-defense-it-program-manager-stefanini-philippines-21287"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Stefanini Philippines, Inc.</strong></td>
-      <td><a href="https://karier.co/in/job/senior-full-stack-engineer-mortgage-stefanini-philippines-11923">Senior Full-Stack Engineer - Mortgage</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>$55–65/hr</code></td>
-      <td align="center">6d</td>
-      <td align="center"><a href="https://karier.co/in/job/senior-full-stack-engineer-mortgage-stefanini-philippines-11923"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
   </tbody>
 </table>
